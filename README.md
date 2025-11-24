@@ -1,0 +1,35 @@
+# Hi there, I'm Julian 👋
+
+**Computer Science Student @ KIT | Automation & Systems Enthusiast | Python Developer**
+
+CS student at Karlsruhe Institute of Technology building practical automation tools and monitoring systems. I enjoy solving real-world problems with clean, maintainable code.
+
+---
+
+## 💻 Tech Stack
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
+**Focus**: REST APIs • Web Scraping • System Automation • Backend Development • CI/CD
+
+---
+
+## 🚀 Featured Projects
+
+**[BigTech Internship Monitoring](https://github.com/wiestju/bigtech-internship-monitoring)** - Automated monitoring system for internship postings at Amazon, Microsoft, Meta, Google, and Apple with real-time Discord notifications  
+`Python` `REST APIs` `GraphQL` `Web Scraping` `GitHub Actions`
+
+**[KIT Anny Booking Automation](https://github.com/wiestju/anny-booking-automation)** - Automated library booking system with SAML SSO authentication and strategic midnight booking  
+`Python` `SAML` `Session Management` `API Integration`
+
+---
+
+## 📫 Contact
+
+[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:b267a@protonmail.com)
+
