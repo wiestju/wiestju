@@ -21,10 +21,13 @@ CS student at Karlsruhe Institute of Technology building practical automation to
 
 ## 🚀 Featured Projects
 
-**[BigTech Internship Monitoring](https://github.com/wiestju/bigtech-internship-monitoring)** - Automated monitoring system for internship postings at Amazon, Microsoft, Meta, Google, and Apple with real-time Discord notifications  
+**[ImmoScout](https://github.com/wiestju/ImmoScout)** - A robust, unofficial Python API wrapper for ImmobilienScout24. Search listings, retrieve exposes, and automate your real estate workflow.
+`Python` `API Wrapper` `PyPI` `Web Scraping` `Real Estate`
+
+**[BigTech Internship Monitoring](https://github.com/wiestju/bigtech-internship-monitoring)** - Automated monitoring system for internship postings at Amazon, Microsoft, Meta, Google, and Apple with real-time Discord notifications
 `Python` `REST APIs` `GraphQL` `Web Scraping` `GitHub Actions`
 
-**[KIT Anny Booking Automation](https://github.com/wiestju/anny-booking-automation)** - Automated library booking system with SAML SSO authentication and strategic midnight booking  
+**[KIT Anny Booking Automation](https://github.com/wiestju/anny-booking-automation)** - Automated library booking system with SAML SSO authentication and strategic midnight booking
 `Python` `SAML` `Session Management` `API Integration`
 
 ---
