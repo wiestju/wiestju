@@ -27,8 +27,11 @@ CS student at Karlsruhe Institute of Technology building practical automation to
 **[BigTech Internship Monitoring](https://github.com/wiestju/bigtech-internship-monitoring)** - Automated monitoring system for internship postings at Amazon, Microsoft, Meta, Google, and Apple with real-time Discord notifications
 `Python` `REST APIs` `GraphQL` `Web Scraping` `GitHub Actions`
 
-**[KIT Anny Booking Automation](https://github.com/wiestju/anny-booking-automation)** - Automated library booking system with SAML SSO authentication and strategic midnight booking
-`Python` `SAML` `Session Management` `API Integration`
+**[Anny Booking Automation](https://github.com/wiestju/anny-booking-automation)** - Automatically reserves university library study spaces on anny.eu via SAML SSO — runs nightly at midnight when new slots open. Supports KIT, TUM, and other German universities.
+`Python` `SAML` `SSO` `GitHub Actions` `API Integration`
+
+**[Artemis CLI](https://github.com/wiestju/artemis-cli)** - Unofficial CLI for the Artemis learning platform used at KIT, TUM, and TU Darmstadt — manage courses, grade submissions, and automate workflows with AI.
+`Python` `CLI` `REST APIs` `KIT` `TUM`
 
 ---
 
