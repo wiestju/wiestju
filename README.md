@@ -21,8 +21,8 @@ CS student at Karlsruhe Institute of Technology building practical automation to
 
 ## 🚀 Featured Projects
 
-**[Triage](https://github.com/PSE-TRIAGE/triage)** - Mutation-testing analysis platform built for KIT's "Praxis der Softwareentwicklung" (software engineering practicum) — a 4-person team project, graded 1.0. I owned the **backend (Python/FastAPI) and PostgreSQL database infrastructure**: raised backend test coverage from 68% → 96%, set up the CI pipeline, and fixed cross-platform deployment and data-parsing bugs. Built with AI-assisted tooling (Claude Code) as part of the workflow.
-`Python` `FastAPI` `PostgreSQL` `Docker` `CI/CD` `Team Project` `Testing`
+**[Triage](https://github.com/PSE-TRIAGE/triage)** - Mutation-testing analysis platform built for KIT's software engineering practicum — a 4-person team project, graded 1.0. Owned the backend (Python/FastAPI) and PostgreSQL database infrastructure.
+`Python` `FastAPI` `PostgreSQL` `Docker` `Team Project`
 
 **[ImmoScout](https://github.com/wiestju/ImmoScout)** - A robust, unofficial Python API wrapper for ImmobilienScout24. Search listings, retrieve exposes, and automate your real estate workflow.
 `Python` `API Wrapper` `PyPI` `Web Scraping` `Real Estate`
